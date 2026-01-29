@@ -1,0 +1,7 @@
+{
+  "name": "git-dependency-test",
+  "version": "1.0.0",
+  "scripts": {
+    "prepare": "echo '🚨 PREPARE SCRIPT EXECUTED 🚨' && touch .prepare-was-run"
+  }
+}
